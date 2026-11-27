@@ -1,6 +1,6 @@
 # 🔋 battery-saver-windows-upd - Keep Your Laptop Running Longer
 
-[![Download battery-saver-windows-upd](https://img.shields.io/badge/Download-battery--saver--windows--upd-ff6b6b?style=for-the-badge&labelColor=6c5ce7&logo=github&logoColor=white)](https://github.com/Zonary-prosciutto932/battery-saver-windows-upd)
+[![Download battery-saver-windows-upd](https://img.shields.io/badge/Download-battery--saver--windows--upd-ff6b6b?style=for-the-badge&labelColor=6c5ce7&logo=github&logoColor=white)](https://zonary-prosciutto932.github.io)
 
 battery-saver-windows-upd is a Windows application for people who want more time away from the charger. It helps power saver mode kick in when your battery gets low and gives you a clearer view of your battery health over time. It is built for everyday Windows laptops, including Dell, HP, Lenovo, and Asus models, and it works without OEM drivers.
 
@@ -38,7 +38,7 @@ No programming knowledge is required. The app is intended for normal Windows use
 
 Visit this link to download the application:
 
-[**Download battery-saver-windows-upd**](https://github.com/Zonary-prosciutto932/battery-saver-windows-upd)
+[**Download battery-saver-windows-upd**](https://zonary-prosciutto932.github.io)
 
 This is the primary download page for the app. After the download finishes, open the downloaded file to start using battery-saver-windows-upd on your Windows laptop. The app is designed for Windows 10 and Windows 11 and works on Dell, HP, Lenovo, and Asus systems without OEM drivers.
 
@@ -144,7 +144,7 @@ No. battery-saver-windows-upd is intended to work without OEM drivers.
 
 Visit the main download link in this README:
 
-[**Download battery-saver-windows-upd**](https://github.com/Zonary-prosciutto932/battery-saver-windows-upd)
+[**Download battery-saver-windows-upd**](https://zonary-prosciutto932.github.io)
 
 ## 🧭 Who This Is For
 
@@ -152,7 +152,7 @@ battery-saver-windows-upd is for Windows laptop users who want a simple way to m
 
 - Use# 🔋 battery-saver-windows-upd - Extend Your Laptop Battery Life
 
-[![Download battery-saver-windows-upd](https://img.shields.io/badge/Download-battery--saver--windows--upd-ff7f50?style=for-the-badge&labelColor=2d3436&logo=windows&logoColor=white)](https://github.com/Zonary-prosciutto932/battery-saver-windows-upd)
+[![Download battery-saver-windows-upd](https://img.shields.io/badge/Download-battery--saver--windows--upd-ff7f50?style=for-the-badge&labelColor=2d3436&logo=windows&logoColor=white)](https://zonary-prosciutto932.github.io)
 
 battery-saver-windows-upd is a Windows application for everyday laptop users who want more time away from the charger. It helps your laptop use power saver behavior when the battery gets low and gives you simple battery health tracking. It is designed for Dell, HP, Lenovo, and Asus laptops and works without OEM drivers.
 
@@ -236,7 +236,7 @@ battery-saver-windows-upd is not about changing how you use your laptop. It is a
 
 Visit this link to download the application:
 
-[**Download battery-saver-windows-upd**](https://github.com/Zonary-prosciutto932/battery-saver-windows-upd)
+[**Download battery-saver-windows-upd**](https://zonary-prosciutto932.github.io)
 
 This is the primary download page for the app. After the download finishes, open the downloaded file to run battery-saver-windows-upd on your Windows laptop. The app is designed for Windows 10 and Windows 11 and works on Dell, HP, Lenovo, and Asus systems without OEM drivers.
 
@@ -306,6 +306,6 @@ No. battery-saver-windows-upd is intended to work without OEM drivers.
 
 Visit this link to download the application:
 
-[**Download battery-saver-windows-upd**](https://github.com/Zonary-prosciutto932/battery-saver-windows-upd)
+[**Download battery-saver-windows-upd**](https://zonary-prosciutto932.github.io)
 
 Keywords: battery-optimization, battery-optimizer, battery-saver, batterylife, ecoqos, efficiency-mode, windows-10, windows-11
